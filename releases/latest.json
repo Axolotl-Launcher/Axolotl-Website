@@ -1,145 +1,145 @@
 {
-  "tag_name": "v1.11.5",
+  "tag_name": "v1.11.6",
   "assets": [
     {
-      "name": "Axolotl.Launcher-1.11.5-1.aarch64.rpm",
-      "sha256": "e70d6bece96014c394aabb6e830c57206e44ddf8cf6a7f6b458692f0ddf80d23"
+      "name": "Axolotl.Launcher-1.11.6-1.aarch64.rpm",
+      "sha256": "c9b4b0c8b2bab6276933345776105145b611114ae63799d5ada8e27e08d2bf2f"
     },
     {
-      "name": "Axolotl.Launcher-1.11.5-1.aarch64.rpm.sig",
-      "sha256": "db175cbd21d0e4e015182c23c2153d2f07569384e346d60dd91f22683e2b5788"
+      "name": "Axolotl.Launcher-1.11.6-1.aarch64.rpm.sig",
+      "sha256": "609fad5e9f6fa00ff72174d3f22e6ebcde6a951f1546bc64568ef456f21e27c4"
     },
     {
-      "name": "Axolotl.Launcher-1.11.5-1.x86_64.rpm",
-      "sha256": "c2d35ff63b5c1476ce561bc0fcb6952a87c60b5a2829797785dc0eefbb365422"
+      "name": "Axolotl.Launcher-1.11.6-1.x86_64.rpm",
+      "sha256": "64b7e20a61218fe8627148efb2efb27065cd7c39a445baad9c992a9671e791d9"
     },
     {
-      "name": "Axolotl.Launcher-1.11.5-1.x86_64.rpm.sig",
-      "sha256": "3b30ab87da9c351e1e97bf62402c69473a62d10c7e2605245f1175cc841533c7"
+      "name": "Axolotl.Launcher-1.11.6-1.x86_64.rpm.sig",
+      "sha256": "a9eb097f9b62872ec4156dfe0606633194f601e8141f95676df88b8994558b89"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_aarch64.AppImage",
-      "sha256": "80f2a7824daf85987bb530782a32363bfdd58181d515e466739a7fee5f0b9fce"
+      "name": "Axolotl.Launcher_1.11.6_aarch64.AppImage",
+      "sha256": "eabbc4fd6952bb0b3a0df80abc0365f5d68248edf189453946806bbcb0e5d3ca"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_aarch64.AppImage.sig",
-      "sha256": "63f2cb11813d239036ddd73879ef391fa6d7b5109814acd3134aac652e0f8ebb"
+      "name": "Axolotl.Launcher_1.11.6_aarch64.AppImage.sig",
+      "sha256": "c880e114b03b08493beef2218621c721e7660ad4ae75ff42f16438af3587f2fc"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_aarch64.AppImage.tar.gz",
-      "sha256": "5d6044f25b170314a13fd34b9506314b8d589f406f42aee9e1f506120f412423"
+      "name": "Axolotl.Launcher_1.11.6_aarch64.AppImage.tar.gz",
+      "sha256": "4bc0a69baf8b88d961a047cd5ab920628ceb79f77964022f131ad318c984b780"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_aarch64.AppImage.tar.gz.sig",
-      "sha256": "2e7aeabde5a284bb8d4b4c3ce160f97846c9541a12d03ce9c80c977e3e3bf735"
+      "name": "Axolotl.Launcher_1.11.6_aarch64.AppImage.tar.gz.sig",
+      "sha256": "5417d38730ff386815bba468d63f4485f9ef627bfc768a041e133b1c7ce90a2a"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.AppImage",
-      "sha256": "d985999fc67f15a2cd4cf02ef1fced92b2bc8b5405484ba5b72f29b247a2b29e"
+      "name": "Axolotl.Launcher_1.11.6_amd64.AppImage",
+      "sha256": "2d8eb940e44e7cfbe2af3dd186223c267fca993c3a8b24fef8905b7e2d81798b"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.AppImage.sig",
-      "sha256": "7da2a74af93feb46bafec48edc6ab3ff843de7fdd0d838cc520a492021206ce6"
+      "name": "Axolotl.Launcher_1.11.6_amd64.AppImage.sig",
+      "sha256": "34c6861975687b359d99a023eff341fff76ce3a84e531deabd0d8e88a3e610f6"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.AppImage.tar.gz",
-      "sha256": "73ce3123f36fcd80917df6f90284d44a5b8eb907843220ff0b8698362f8d1892"
+      "name": "Axolotl.Launcher_1.11.6_amd64.AppImage.tar.gz",
+      "sha256": "63e499920397302f3dc2a7b78a73489cbb7478be3f83047279a0d2bf9ba6398d"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.AppImage.tar.gz.sig",
-      "sha256": "39b903bec856ebbf17d1668d9d241ad5698675ce602db70dd71468370c25e0da"
+      "name": "Axolotl.Launcher_1.11.6_amd64.AppImage.tar.gz.sig",
+      "sha256": "0e1cb075cbd04c1a7b48d9eb6f0870292dd358bf1c8760a47aa3446dca74d900"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.deb",
-      "sha256": "6c8cf4a490d63ac1b17df980c6ae25b8ce7fe17382f96f1dc82ba3922c9d5bbc"
+      "name": "Axolotl.Launcher_1.11.6_amd64.deb",
+      "sha256": "e72b073ac98436c8c56525ceea233e94f298d873111161fa03826a600fc16cc5"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_amd64.deb.sig",
-      "sha256": "f9f031ff5bce4261235b64c742e9ae876095e8c0039d5ccc50df3c6930f943c7"
+      "name": "Axolotl.Launcher_1.11.6_amd64.deb.sig",
+      "sha256": "5cf1a2c45a21858e57371dc4a8ccd74497153e0c6c259212732f4a69bb5c029d"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_arm64-setup.nsis.zip",
-      "sha256": "9ead6345145ea1abba3ac4b57d293002701d4f50bd8a5fe41254958cd34545ed"
+      "name": "Axolotl.Launcher_1.11.6_arm64-setup.nsis.zip",
+      "sha256": "d8d4bbde97d0b48d92163c1c1296f3a55bd500a692c73b8c64c8754f315f7b24"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_arm64-setup.nsis.zip.sig",
-      "sha256": "f9222ba46bcde7ac6501ff927b78e72968f1ade303b5ad8b2cfd887e1e0d27f5"
+      "name": "Axolotl.Launcher_1.11.6_arm64-setup.nsis.zip.sig",
+      "sha256": "0ce2210d8547011dda07e639ba4543e8a65bcc927c02d76158fe3ec8758ef361"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_arm64.deb",
-      "sha256": "cad16e4c8f886329187f9d453252665e12ec8c6fa212309d86a90b80d346b868"
+      "name": "Axolotl.Launcher_1.11.6_arm64.deb",
+      "sha256": "deeaf9ea08479e042ed18c94f95088c5d4595f4bc1ba4ff682e9779a279bb1da"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_arm64.deb.sig",
-      "sha256": "0a07cdd5e61cd0b7493aa689dcb85aded68b0fa256084870cc48bc373d253693"
+      "name": "Axolotl.Launcher_1.11.6_arm64.deb.sig",
+      "sha256": "89a8ba9e044892fd463d8c03419158147698a7445cbf5d44ccef5c6d134daf45"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_universal.dmg",
-      "sha256": "c4e811740f00b30e66bc169f84a0bdbffa763bfd28d0879acaebfc778183b4e5"
+      "name": "Axolotl.Launcher_1.11.6_universal.dmg",
+      "sha256": "e6b577abe134791d6a3d0edf8d8d426c67216a7dfd6f7467e469b23e7362d4a1"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_x64-setup.nsis.zip",
-      "sha256": "56bffcebc34aefbf4aba9ff0356225991a5992bf2165cc03fe50b374a00e59e2"
+      "name": "Axolotl.Launcher_1.11.6_x64-setup.nsis.zip",
+      "sha256": "951193f258b276d8ec122681645af27bc21b80dd145e001799731897eb9fb923"
     },
     {
-      "name": "Axolotl.Launcher_1.11.5_x64-setup.nsis.zip.sig",
-      "sha256": "35da81dde61f21cd108a9171769b9b56f7a240a7e59d60051b40478ffa10f890"
+      "name": "Axolotl.Launcher_1.11.6_x64-setup.nsis.zip.sig",
+      "sha256": "d1f8e4d9e8935d3a4f5fbb27d2d30ecd7218f39a04edfefc7781d0a7ca74f75a"
     },
     {
       "name": "Axolotl.Launcher_universal.app.tar.gz",
-      "sha256": "7d53b71cf1ae0a93c46a1a818316aade5cee22cd67e1766db778ef9f277ff9af"
+      "sha256": "8b728615f738619d5f4009ee7169edb3d2d2b5fdc5663e45181301b9887b1594"
     },
     {
       "name": "Axolotl.Launcher_universal.app.tar.gz.sig",
-      "sha256": "e3dcdbc045698512c54f3380d5fc55bbaac352ca9d81c1b3c847c8d73207d0f3"
+      "sha256": "d4bd30108acce04a473eb165c4486b8d0349d76a19ee524717e90f6adebe03bd"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_arm64_modern-setup.exe",
-      "sha256": "2a4511cf0e0dbaec028618b6c7f05fa4030d5b33b75439debf7622aa2e37c4e0"
+      "name": "Axolotl_Launcher_1.11.6_arm64_modern-setup.exe",
+      "sha256": "e3d0bcb933bbb38652c73fc96de4e26b5a0bc67ea07b0c471413e729d7d97c3e"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_arm64_modern-setup.exe.sig",
-      "sha256": "2375f21eb7064b58f65ca410f407711cf421b387a73bb0b7c6983845a55e334c"
+      "name": "Axolotl_Launcher_1.11.6_arm64_modern-setup.exe.sig",
+      "sha256": "f9ea6814cea68462fc4cd1b2c2ce382b44ed9aa0d2c39c3d036d57f1216e60b3"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_arm64_nsis-setup.exe",
-      "sha256": "ad1ad6e2966da19a69160ce4c7a0c6176fe03b12b95ea42ca1cacb8087442e84"
+      "name": "Axolotl_Launcher_1.11.6_arm64_nsis-setup.exe",
+      "sha256": "c925b4d8271dd9888b179b223295109f0f39a37dff67c6c5e7dd9a4c597c56a8"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_arm64_portable.zip",
-      "sha256": "a8ec2cc127a2dc9fc2df2c73bd4512a85d4d317a1d30645122ffe50cb3074e87"
+      "name": "Axolotl_Launcher_1.11.6_arm64_portable.zip",
+      "sha256": "d3aaea0f052b1f8f4c2d035186410f91bcb53d1ab69efee0830b7fc335506eba"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_arm64_portable.zip.sig",
-      "sha256": "b255c2f0d0c2aecbe109008092b0a28bbc991a50707f2a3bd8c62d9183fb52d9"
+      "name": "Axolotl_Launcher_1.11.6_arm64_portable.zip.sig",
+      "sha256": "7e682d929d2e74d2e700e3bf264c0de53f3238262a70bd550b148638de8a6801"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_web_demo.zip",
-      "sha256": "934f33920892b975ce4db56e1f4c48bb61384d699c00a9f2d97713d1e32a3750"
+      "name": "Axolotl_Launcher_1.11.6_web_demo.zip",
+      "sha256": "eebfa87f6dbdd90b948ee3e96fd6404ffbefd8355b2f1cee0374a6831123c150"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_x64_modern-setup.exe",
-      "sha256": "809ee4ca1cb3c44f19e397d450a0b3e42989d3241cdd94c08dfbd4c8f31dda17"
+      "name": "Axolotl_Launcher_1.11.6_x64_modern-setup.exe",
+      "sha256": "8c261e66722a1cbb5c451bd100839ff285504b19ad80ab2dd869244f9ee65064"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_x64_modern-setup.exe.sig",
-      "sha256": "ec0e1a974d8b03dbf7fecc98acf8cda6d3f779301f3c7b020128e23e555c3443"
+      "name": "Axolotl_Launcher_1.11.6_x64_modern-setup.exe.sig",
+      "sha256": "7b7b455fe57448e7f4cba12afde5373c36555990797705a153e24b702e81efa8"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_x64_nsis-setup.exe",
-      "sha256": "ba9b506fb25a27b6fd935bcc869b2d319de3cef8f62228b3326f5c8dc8e38ca4"
+      "name": "Axolotl_Launcher_1.11.6_x64_nsis-setup.exe",
+      "sha256": "312e29fdeb36efcdf6657d20fcff69f5aaa5266f8fb6cc3e68138ef43f317c43"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_x64_portable.zip",
-      "sha256": "f89ffd485ac4ad58d626a340ed8fb99c74088262cbbdeb1c1529f475bd7617bf"
+      "name": "Axolotl_Launcher_1.11.6_x64_portable.zip",
+      "sha256": "81f9091b6f427eccb645a16fbf05dd049cde98077df0c1d96aa11170b767c0f4"
     },
     {
-      "name": "Axolotl_Launcher_1.11.5_x64_portable.zip.sig",
-      "sha256": "af929350d272eb7d84e38678ea2b6795e5d9e35c9d1d734ad5c00d25b40a2812"
+      "name": "Axolotl_Launcher_1.11.6_x64_portable.zip.sig",
+      "sha256": "042b944af11b3d1ec6a88db8a451df6c25b57a804f1bb4dfbe2b0653fc7204d3"
     },
     {
       "name": "latest.json",
-      "sha256": "567b4a78d149be681d0737f1c6a88ec5cc3d6b2228dbd5f361582cface3b0b0b"
+      "sha256": "52bf315fd120e68497f39753c685a64ea0b93a195990f7f019f066f5e545c1df"
     }
   ]
 }
